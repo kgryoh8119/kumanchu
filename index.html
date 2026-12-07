@@ -57,7 +57,7 @@
   }
 })();
 </script>
-<script type="module" crossorigin src="./assets/index-dyiVZelk.js"></script>
+  <script type="module" crossorigin src="./assets/index-dyiVZelk.js"></script>
   <link rel="stylesheet" crossorigin href="./assets/index-Df1_h-Fh.css">
 </head>
 <body>
@@ -89,12 +89,17 @@
   <canvas id="minimap" width="176" height="176"></canvas>
   <div id="context-action" class="hidden"></div>
   <div id="equip-wrap">
-    <div id="item-info"></div>
-    <div id="equip-cats"></div>
-    <div id="equip-bar"></div>
+    <div id="equip-panel" class="hidden">
+      <div id="item-name"></div>
+      <div id="item-info"></div>
+      <div id="equip-cats"></div>
+      <div id="equip-bar"></div>
+    </div>
+    <button id="equip-chip" type="button"></button>
   </div>
-  <div id="radio-panel">
-    <div class="radio-title">無線 <span id="radio-target">客1</span></div>
+  <button id="radio-toggle" type="button">📻 無線</button>
+  <div id="radio-panel" class="hidden">
+    <div class="radio-title">無線：<span id="radio-target">客1</span>に指示</div>
     <div id="guest-chips"></div>
     <div class="radio-btns">
       <button id="btn-order-move" type="button">移動</button>
@@ -114,7 +119,7 @@
   <div id="joy-base"><div id="joy-knob"></div></div>
   <div id="look-area"></div>
   <div id="touch-btns">
-    <button id="tb-use" class="tbtn main" type="button"><span class="ic">✋</span><span class="lb">使う</span></button>
+    <button id="tb-use" class="tbtn main" type="button"><span class="ic">✋</span><span class="lb">使う</span><span class="lb2" id="tb-use-item"></span></button>
     <button id="tb-dash" class="tbtn" type="button"><span class="ic">💨</span><span class="lb">ダッシュ</span></button>
     <button id="tb-crouch" class="tbtn" type="button"><span class="ic">🦵</span><span class="lb">しゃがみ</span></button>
     <button id="tb-view" class="tbtn" type="button"><span class="ic">👁</span><span class="lb" id="tb-view-lb">一人称</span></button>
@@ -143,7 +148,7 @@
     </div>
     <div class="col">
       <h3>スマホ（横画面）</h3>
-      <p>左側の好きな場所に触れるとスティックが出ます（移動）/ 右側ドラッグ 視点<br>右下の大きなボタンで 使用・ダッシュ（切替式）・しゃがみ・視点・遠隔起動<br>下のタブ＋スロットで装備切替、無線パネルから客へ指示</p>
+      <p>左側の好きな場所に触れるとスティックが出ます（移動）/ 右側ドラッグ 視点<br>右下の大きなボタンで 使用・ダッシュ（切替式）・しゃがみ・視点・遠隔起動<br>装備の切り替えは下の装備チップをタップ、客への指示は右の「📻 無線」ボタンから</p>
     </div>
   </div>
   <p id="upcoming">今後追加予定： ヒグマ / ぬいぐるみクマ / アライグマ / ドデカスーパーヒグマ / 都市部フィールド</p>
